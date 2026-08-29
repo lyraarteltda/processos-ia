@@ -1,0 +1,13 @@
+{
+  "name": "processos-ia",
+  "version": "1.0.0",
+  "description": "Documentador de Processos e POPs: descreva um processo do seu negócio e receba um Procedimento Operacional Padrão pronto — etapas numeradas, responsáveis, fluxo visual e checklist.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "lint": "echo 'No linter configured — static HTML project'"
+  },
+  "keywords": ["maestria-da-ia", "community-tool", "byok"],
+  "author": "APP-BUILDER-01",
+  "license": "UNLICENSED"
+}
