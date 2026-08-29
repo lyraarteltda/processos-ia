@@ -397,7 +397,8 @@ const ApiKeyManager = (function() {
 
   function init() {
     renderInputs('key-inputs');
-    renderModelPicker('key-model-select'); // no-op if the select is absent (COR-040)
+    renderModelPicker('key-model-select');  // no-op if the select is absent (COR-040)
+    renderModelPicker('model-select');      // studio picker — populate at load so it's never empty on first-login (COR-041)
     setupModal();
   }
 
